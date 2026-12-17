@@ -1,0 +1,6 @@
+config.env
+.env
+myenv/
+__pycache__/
+qdrant_db/.lock
+dem.py
